@@ -50,7 +50,7 @@ pipenv shell
 
 To run the test suite, use:
 ```sh
-pytest -x
+pytest -xf
 ```
 
 ## Tasks
